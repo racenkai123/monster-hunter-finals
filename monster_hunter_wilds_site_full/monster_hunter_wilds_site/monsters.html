@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monsters | Monster Hunter Wilds Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MH Wilds Guide</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="monsters.html">Monsters</a>
+      <a href="weapons.html">Weapons</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <h1>Monsters</h1>
+    <p>Search and filter monsters to learn their difficulty, type, and basic hunting tips.</p>
+
+    <div class="controls">
+      <input id="monsterSearch" type="text" placeholder="Search monsters...">
+      <select id="monsterFilter">
+        <option value="all">All Difficulties</option>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+        <option value="very hard">Very Hard</option>
+      </select>
+    </div>
+
+    <div id="monsterGrid" class="card-grid"></div>
+  </main>
+
+  <footer>
+    <p>Fan-made student project. Not affiliated with Capcom.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
